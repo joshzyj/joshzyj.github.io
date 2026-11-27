@@ -33,7 +33,7 @@ author_profile: true
 .vr-btn-ghost:hover { border-color: #a84a22; }
 </style>
 
-<p class="vr-lead"><strong>Vibe researching</strong> is doing real empirical social science by <em>directing coding agents</em> — Claude Code and Codex — rather than writing every line yourself. You describe the study; the agent runs the brainstorm, the design, the analysis, the draft, and the checks. The discipline that separates it from careless automation is <strong>verification</strong>: nothing is trusted until an independent pass confirms it.</p>
+<p class="vr-lead"><strong>Vibe researching</strong> is doing real empirical social science by <em>directing coding agents</em> — Claude Code and Codex — rather than writing every line yourself. You describe the study; the agent runs the brainstorm, the design, the analysis, the draft, and the checks. <strong>Responsible vibe researching</strong> delegates the doing and keeps the judgement: you decide what is asked and what is claimed, the agent's work is bounded and recorded, and nothing enters a claim until it has passed a check you chose and can defend.</p>
 
 This is the home of my **participant handbook**, written for a two-hour hands-on workshop. It is not a slide transcript — it is a tutorial you can work through at your own pace, on your own machine, from *"Claude is not yet installed"* all the way to a complete, verified, journal-ready paper draft built on real [CFPS](http://www.isss.pku.edu.cn/cfps/en/) data. Every command, figure, table, and verification finding in it came from an actual run — including the **seven critical errors** that verification caught before the manuscript went anywhere.
 
@@ -53,6 +53,19 @@ This is the home of my **participant handbook**, written for a two-hour hands-on
 <div class="vr-note">
 <strong>Updated October 2026.</strong> Both editions now match Claude Code v2.1.296 (Opus 5.5, Sonnet 5.5, Haiku 5.5, Fable 5.1), Codex CLI 0.154, ZCode 3.15 on GLM-5.3, and current DeepSeek, Ollama and CCR setups. The biggest change to know: new Claude Code sessions now start in <em>auto</em> permission mode, so the handbook shows how to set <em>Manual</em> for restricted data.
 </div>
+
+## Responsible vibe researching
+
+A researcher who works through a coding agent is held to the criteria social science already applies to any study: pre-specification, disclosure, protection of participants and data, provenance, reproducibility, measurement validity, warranted inference, and an independent check. Responsible use is not a separate standard for AI. My new paper turns it into four things to do, in the order a project meets them.
+
+<ul class="vr-parts">
+  <li><strong>Specify.</strong> Fix the question, the estimand and the rule for what counts as support in a plan the agent cannot edit.</li>
+  <li><strong>Contain.</strong> Bound what the agent can read, run and send with controls outside the agent, graded by how sensitive the data are.</li>
+  <li><strong>Record.</strong> Let the tool, not the agent, write the log, so that everything it did can be seen and rerun.</li>
+  <li><strong>Verify.</strong> Check everything the paper asserts against something the agent did not write and cannot alter.</li>
+</ul>
+
+Where a requirement cannot be met, delegate less and say so. The paper is listed under [The papers](#the-papers) below.
 
 ## See a full run
 
@@ -105,6 +118,15 @@ The companion paper is the measurement one. It is where the workshop's κ ≥ 0.
   <div class="vr-btns">
     <a class="vr-btn vr-btn-primary" href="https://doi.org/10.1177/08944393251366243">View via DOI &rarr;</a>
   </div>
+</div>
+
+The newest paper sets the standard. It asks how far a researcher may delegate to a coding agent and how they must check what it returns, shows how Open Scholar Skills builds the four requirements into its workflow, and says where that tool stops short.
+
+<div class="vr-paper">
+  <div class="vr-eyebrow">New paper · Manuscript in preparation</div>
+  <h3>Responsible Vibe Researching: How Social Scientists Should Use Coding Agents</h3>
+  <p class="vr-cite">Zhang, Y. (2026). Responsible vibe researching: how social scientists should use coding agents. Manuscript in preparation.</p>
+  <p class="vr-cite">Responsible vibe researching delegates the doing and keeps the judgement: the researcher decides what is asked and what is claimed, the agent's work is bounded and recorded, and nothing enters a claim until it has passed a check the researcher chose and can defend. Four requirements follow: specification, containment, recording and verification.</p>
 </div>
 
 ## The talk
