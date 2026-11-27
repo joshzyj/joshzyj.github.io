@@ -127,6 +127,9 @@ The newest paper sets the standard. It asks how far a researcher may delegate to
   <h3>Responsible Vibe Researching: How Social Scientists Should Use Coding Agents</h3>
   <p class="vr-cite">Zhang, Y. (2026). Responsible vibe researching: how social scientists should use coding agents. Manuscript in preparation.</p>
   <p class="vr-cite">Responsible vibe researching delegates the doing and keeps the judgement: the researcher decides what is asked and what is claimed, the agent's work is bounded and recorded, and nothing enters a claim until it has passed a check the researcher chose and can defend. Four requirements follow: specification, containment, recording and verification.</p>
+  <div class="vr-btns">
+    <a class="vr-btn vr-btn-primary" href="/files/responsible-vibe-researching.pdf">Read the draft (PDF, 27 Nov 2026) &rarr;</a>
+  </div>
 </div>
 
 ## The talk
