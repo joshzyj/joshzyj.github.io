@@ -66,13 +66,13 @@ I have presented *Vibe Researching* in invited workshops, seminars, and courses 
 - **The Hong Kong University of Science and Technology (Guangzhou)** — *Responsible Vibe Researching with Coding Agents*, an invited talk (September 4).
 - **Gerontological Society of America (GSA)** — *Vibe Researching with Agentic AI for Social Sciences*, an invited talk in the two-part workshop series on AI in aging research hosted by the Chinese Gerontology Studies Interest Group, on Zoom (September 23).
 - **University of Macau (UM)** — [*Vibe Researching with Agentic AI in the Social Sciences*](https://fss.um.edu.mo/fss-dsoc-seminar-vibe-researching-with-agentic-ai-in-the-social-sciences), an FSS-DSOC seminar hosted by the Department of Sociology, Faculty of Social Sciences (October 21).
-- **Princeton University** — *How Should Social Scientists Use Coding Agents?*, an invited talk hosted by the Center on Contemporary China (December 7).
+- **Princeton University** — *Moving Toward Responsible Vibe Researching: How Should Social Scientists Use Coding Agents?*, an invited talk hosted by the Paul and Marcia Wythes Center on Contemporary China (December 7).
 
 If you need *Vibe Researching* with coding agents workshops or lectures, please reach out to me directly: yongjun.zhang at stonybrook.edu.
 
 ## Upcoming Talks/Workshops
 
-- **Penn State University** — *Agentic AI for Social Sciences*, an invited talk hosted by the [Center for Social Data Analytics (C-SoDA)](https://soda.la.psu.edu/) (December 2026).
+- **Penn State University** — *Agentic AI for Social Sciences*, an invited talk hosted by the [Center for Social Data Analytics (C-SoDA)](https://soda.la.psu.edu/) (2027).
 - **Institut Polytechnique de Paris** — *Vibe Researching as Wolf Coming: Can AI Agents with Skills Replace or Augment Social Scientists?*, a talk in the [AI & Social Sciences Seminar](https://www.css.cnrs.fr/ai-social-sciences-seminar-2/) hosted by the Computational Social Science group at CREST (14 April 2027).
 
 ## Summer CSS Workshop
