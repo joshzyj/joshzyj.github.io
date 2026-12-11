@@ -123,12 +123,13 @@ The companion paper is the measurement one. It is where the workshop's κ ≥ 0.
 The newest paper sets the standard. It asks how far a researcher may delegate to a coding agent and how they must check what it returns, shows how Open Scholar Skills builds the four requirements into its workflow, and says where that tool stops short.
 
 <div class="vr-paper">
-  <div class="vr-eyebrow">New paper · Manuscript in preparation</div>
+  <div class="vr-eyebrow">New paper · Preprint · SocArXiv</div>
   <h3>Responsible Vibe Researching: How Social Scientists Should Use Coding Agents</h3>
-  <p class="vr-cite">Zhang, Y. (2026). Responsible vibe researching: how social scientists should use coding agents. Manuscript in preparation.</p>
+  <p class="vr-cite">Zhang, Y. (2026). Responsible vibe researching: how social scientists should use coding agents. <em>SocArXiv</em>. <a href="https://doi.org/10.31235/osf.io/duw9h_v1">https://doi.org/10.31235/osf.io/duw9h_v1</a></p>
   <p class="vr-cite">Responsible vibe researching delegates the doing and keeps the judgement: the researcher decides what is asked and what is claimed, the agent's work is bounded and recorded, and nothing enters a claim until it has passed a check the researcher chose and can defend. Four requirements follow: specification, containment, recording and verification.</p>
   <div class="vr-btns">
-    <a class="vr-btn vr-btn-primary" href="/files/responsible-vibe-researching.pdf">Read the draft (PDF, 27 Nov 2026) &rarr;</a>
+    <a class="vr-btn vr-btn-primary" href="https://doi.org/10.31235/osf.io/duw9h_v1">Read the preprint &rarr;</a>
+    <a class="vr-btn vr-btn-ghost" href="/files/responsible-vibe-researching.pdf">Draft PDF (27 Nov 2026)</a>
   </div>
 </div>
 
