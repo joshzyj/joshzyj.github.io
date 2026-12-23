@@ -73,6 +73,7 @@ If you need *Vibe Researching* with coding agents workshops or lectures, please 
 ## Upcoming Talks/Workshops
 
 - **Penn State University** — *Agentic AI for Social Sciences*, an invited talk hosted by the [Center for Social Data Analytics (C-SoDA)](https://soda.la.psu.edu/) (2027).
+- **University of Connecticut (UConn)** — *Moving Toward Responsible Vibe Researching: How Should Social Scientists Use Coding Agents?*, an invited talk hosted by the Department of Sociology (March 31, 2027).
 - **Institut Polytechnique de Paris** — *Vibe Researching as Wolf Coming: Can AI Agents with Skills Replace or Augment Social Scientists?*, a talk in the [AI & Social Sciences Seminar](https://www.css.cnrs.fr/ai-social-sciences-seminar-2/) hosted by the Computational Social Science group at CREST (14 April 2027).
 
 ## Summer CSS Workshop
