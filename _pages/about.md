@@ -10,7 +10,7 @@ redirect_from:
 
 I am a computational sociologist who applies natural language processing and computer vision to big data to study political, social, and organizational behavior. I received my Sociology PhD from the University of Arizona in 2020 and am an Associate Professor of [Sociology](https://www.stonybrook.edu/commcms/sociology//people/faculty/Zhang.php) and the [Institute for Advanced Computational Science (IACS)](https://iacs.stonybrook.edu/) at Stony Brook University, with affiliations in Asian and Asian American Studies, the AI Innovation Institute, and the Center for Changing Systems of Power, and as a research affiliate at New York University.
 
-My work has appeared in leading journals such as the [American Journal of Sociology](https://yongjunzhang.com/files/Fiel-Zhang-2019_AJS.pdf), [Demography](https://doi.org/10.1007/s13524-017-0632-9), the [Journal of Marriage and Family](https://yongjunzhang.com/files/jomf.12419.pdf), and [Poetics](https://doi.org/10.1016/j.poetic.2018.05.001), and has been recognized with the 2020 ASA James Coleman Award, among other honors. My current research examines mobility, segregation, and polarization in the U.S., and—increasingly—how AI shapes society and how society shapes AI, including the responsible use of AI to address challenges such as conflict, climate change, and community resilience.
+My work has appeared in leading journals such as [Nature Communications](https://doi.org/10.1038/s41467-026-81098-z), the [American Journal of Sociology](https://yongjunzhang.com/files/Fiel-Zhang-2019_AJS.pdf), [Demography](https://doi.org/10.1215/00703370-12193739), the [Journal of Marriage and Family](https://yongjunzhang.com/files/jomf.12419.pdf), and [Poetics](https://doi.org/10.1016/j.poetic.2018.05.001), and has been recognized with the 2020 ASA James Coleman Award, among other honors. My current research examines mobility, segregation, and polarization in the U.S., and—increasingly—how AI shapes society and how society shapes AI, including the responsible use of AI to address challenges such as conflict, climate change, and community resilience.
 
 I teach Intro to Computational Social Science and Research Methods in Sociology at Stony Brook University. If you need CSS-related talks or workshops, feel free to reach out.
 
@@ -94,6 +94,8 @@ Yongjun Zhang. 2026. "[Responsible Vibe Researching: How Social Scientists Shoul
 Yongjun Zhang. 2026. "[Vibe Researching: Can AI Agents with Skills Replace or Augment Social Scientists?](https://doi.org/10.1080/21620555.2026.2707167)" Chinese Sociological Review, 1–36. [Free full text](https://www.tandfonline.com/eprint/A7U8VWGZ9GD3ESISGS9U/full?target=10.1080/21620555.2026.2707167).
 
 Ting‐Syuan Lin and Yongjun Zhang. "[Multidimensional Segregation Among Asian American Voters: Racial, Income, and Partisan Sorting in New York and California.](https://doi.org/10.1002/psp.70271)" Population, Space and Place 32, no. 4 (2026): e70271.
+
+Yongjun Zhang and Siwei Cheng. 2025. "[Mobility-Based Segregation in U.S. Metropolitan Areas](https://doi.org/10.1215/00703370-12193739)." Demography 62, no. 4: 1237–1265.
 
 Hao Lin and Yongjun Zhang. 2025. "[Navitaging The Risks of Using LLMs for Text Annotation in Social Science Research](https://doi.org/10.48550/arXiv.2503.22040)." Social Science Computer Review.
 
