@@ -1,0 +1,1 @@
+{%- assign p = include.p -%}- {{ p.authors }}. {{ p.year }}. "{{ p.title }}." *{{ p.venue }}*{% if p.details %}, {{ p.details }}{% endif %}.{% if p.doi %} [doi:{{ p.doi }}](https://doi.org/{{ p.doi }}){% elsif p.url %} [Link]({{ p.url }}){% endif %}{% if p.note %} ({{ p.note }}){% endif %}{% if p.page %} · [About this paper]({{ site.url }}{{ p.page }}){% endif %}

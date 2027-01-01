@@ -1,0 +1,15 @@
+---
+layout: null
+sitemap: false
+permalink: /publications.bib
+---
+{% assign groups = "articles,books,other" | split: "," %}{% for g in groups %}{% for p in site.data.publications[g] %}@{% if g == "articles" %}article{% elsif g == "books" %}book{% else %}misc{% endif %}{ {{- p.key }},
+  author = { {{- p.authors | replace: ", and ", " and " | replace: ", ", " and " -}} },
+  title = { {{- p.title -}} },
+  {% if g == "articles" %}journal{% elsif g == "books" %}publisher{% else %}howpublished{% endif %} = { {{- p.venue -}} },
+  year = { {{- p.year -}} }{% if p.doi %},
+  doi = { {{- p.doi -}} }{% elsif p.url %},
+  url = { {{- p.url -}} }{% endif %}
+}
+
+{% endfor %}{% endfor %}

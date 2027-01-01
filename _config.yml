@@ -10,8 +10,8 @@ locale                   : "en-US"
 title                    : "Yongjun Zhang"
 title_separator          : "-"
 name                     : &name "Yongjun Zhang"
-description              : &description "Sociologist. Ph.D."
-url                      : https://joshzyj.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+description              : &description "Yongjun Zhang is a computational sociologist and Associate Professor of Sociology and the Institute for Advanced Computational Science at Stony Brook University. He studies mobility, segregation and polarization in the U.S., and how AI agents change social science research."
+url                      : https://yongjunzhang.com # canonical address (CNAME); was https://joshzyj.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "joshzyj/joshzyj.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
@@ -67,6 +67,9 @@ social:
   type                   : # Person or Organization (defaults to Person)
   name                   : # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
+    - "https://orcid.org/0000-0002-8265-925X"
+    - "https://scholar.google.com/citations?user=3t2vqB0AAAAJ"
+    - "https://github.com/joshzyj"
 
 
 # Analytics
@@ -80,10 +83,10 @@ analytics:
 author:
   name             : #"Yongjun Zhang"
   avatar           : "profile.jpg"
-  bio              : "Sociologist, Ph.D."
+  bio              : "Computational sociologist. Associate Professor, Stony Brook University."
   location         : "Stony Brook, NY"
   employer         :
-  googlescholar    :
+  googlescholar    : "https://scholar.google.com/citations?user=3t2vqB0AAAAJ"
   email            : 
   uri              :
   bitbucket        :
@@ -92,7 +95,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : 
+  github           : "joshzyj"
   google_plus      :
   keybase          :
   instagram        :
@@ -140,6 +143,10 @@ exclude:
   - Rakefile
   - README
   - tmp
+  - vendor
+  - markdown_generator
+  - talkmap.ipynb
+  - talkmap.py
 keep_files:
   - .git
   - .svn

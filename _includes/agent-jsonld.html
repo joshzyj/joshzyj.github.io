@@ -1,0 +1,87 @@
+{% comment %}
+  Structured data for search engines and AI agents (schema.org JSON-LD).
+  Person on every page; Software on the homepage; ScholarlyArticle list on the
+  Publications page; a single ScholarlyArticle on pages that set page.paper.
+  Publication data comes from _data/publications.yml.
+{% endcomment %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "{{ site.url }}/#person",
+  "name": "Yongjun Zhang",
+  "url": "{{ site.url }}/",
+  "image": "{{ site.url }}/images/{{ site.author.avatar }}",
+  "jobTitle": "Associate Professor of Sociology and the Institute for Advanced Computational Science",
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "Stony Brook University",
+    "url": "https://www.stonybrook.edu/"
+  },
+  "alumniOf": [
+    {"@type": "CollegeOrUniversity", "name": "University of Arizona"},
+    {"@type": "CollegeOrUniversity", "name": "Peking University"}
+  ],
+  "knowsAbout": ["computational social science", "segregation", "human mobility", "political polarization", "social movements", "AI agents in social science research", "large language models", "research integrity"],
+  "sameAs": {{ site.social.links | jsonify }}
+}
+</script>
+{% if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "Open Scholar Skill (open-scholar-skill)",
+  "description": "Skills for Claude Code and other coding agents that structure AI-assisted social science research from question to manuscript, with verification at each stage: statistics reconciled against the analysis, citations checked against their sources, and restricted data kept on the researcher's machine.",
+  "codeRepository": "https://github.com/joshzyj/open-scholar-skill",
+  "license": "https://github.com/joshzyj/open-scholar-skill/blob/main/LICENSE",
+  "author": {"@id": "{{ site.url }}/#person"},
+  "isAccessibleForFree": true
+}
+</script>
+{% endif %}
+{% if page.url == "/publications/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Publications by Yongjun Zhang",
+  "itemListElement": [
+  {% assign all_pubs = site.data.publications.articles | concat: site.data.publications.other %}
+  {% for p in all_pubs %}
+    {
+      "@type": "ListItem",
+      "position": {{ forloop.index }},
+      "item": {
+        "@type": "ScholarlyArticle",
+        "name": {{ p.title | jsonify }},
+        "author": {{ p.authors | jsonify }},
+        "datePublished": "{{ p.year }}",
+        "isPartOf": {{ p.venue | jsonify }}{% if p.doi %},
+        "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": {{ p.doi | jsonify }}},
+        "url": "https://doi.org/{{ p.doi }}"{% elsif p.url %},
+        "url": {{ p.url | jsonify }}{% endif %}
+      }
+    }{% unless forloop.last %},{% endunless %}
+  {% endfor %}
+  ]
+}
+</script>
+{% endif %}
+{% if page.paper %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": {{ page.paper.title | jsonify }},
+  "name": {{ page.paper.title | jsonify }},
+  "author": {"@id": "{{ site.url }}/#person", "name": "Yongjun Zhang"},
+  "datePublished": {{ page.paper.date | jsonify }},
+  "publisher": {{ page.paper.publisher | jsonify }},
+  "abstract": {{ page.paper.abstract | jsonify }},
+  "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": {{ page.paper.doi | jsonify }}},
+  "url": "https://doi.org/{{ page.paper.doi }}"{% if page.paper.pdf %},
+  "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "{{ site.url }}{{ page.paper.pdf }}"}{% endif %}
+}
+</script>
+{% endif %}
