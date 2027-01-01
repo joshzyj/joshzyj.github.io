@@ -1,0 +1,17 @@
+{%- comment -%}One publication entry (HTML). Param: p. Used by _pages/publications.html.{%- endcomment -%}
+{%- assign p = include.p -%}
+{%- capture slugs -%}{% for a in p.areas %}{{ a | downcase | replace: " & ", "-" | replace: ", ", "-" | replace: " ", "-" }} {% endfor %}{%- endcapture -%}
+{%- if p.doi -%}{%- capture link -%}https://doi.org/{{ p.doi }}{%- endcapture -%}{%- else -%}{%- assign link = p.url -%}{%- endif -%}
+<li class="pub" data-areas="{{ slugs | strip }}">
+  <p class="pub-title">{% if link %}<a href="{{ link }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
+  <p class="pub-authors">{{ p.authors | replace: "Yongjun Zhang", "<strong>Yongjun Zhang</strong>" }}</p>
+  <p class="pub-venue"><em>{{ p.venue }}</em>{% if p.details %}, {{ p.details }}{% endif %}{% if p.note %} <span class="pub-badge">{{ p.note }}</span>{% endif %}</p>
+  <p class="pub-links">{% if p.doi %}<a class="pub-btn" href="https://doi.org/{{ p.doi }}">DOI</a>{% elsif p.url %}<a class="pub-btn" href="{{ p.url }}">Link</a>{% endif %}{% if p.pdf %}<a class="pub-btn" href="{{ p.pdf }}">PDF</a>{% endif %}{% if p.page %}<a class="pub-btn" href="{{ p.page }}">About</a>{% endif %}</p>
+  <details class="pub-cite"><summary class="pub-btn">BibTeX</summary><pre>@{% if p.venue contains "preprint" or p.venue contains "Proceedings" or p.venue contains "Workshop" or p.venue contains "IEEE" %}misc{% else %}article{% endif %}{ {{- p.key }},
+  author = { {{- p.authors | replace: ", and ", " and " | replace: ", ", " and " -}} },
+  title = { {{- p.title -}} },
+  journal = { {{- p.venue -}} },
+  year = { {{- p.year -}} }{% if p.doi %},
+  doi = { {{- p.doi -}} }{% endif %}
+}</pre></details>
+</li>

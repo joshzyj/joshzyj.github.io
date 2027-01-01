@@ -1,20 +1,15 @@
 ---
 permalink: /
-title: "Welcome"
-excerpt: "About me"
+title: "About"
+excerpt: "Yongjun Zhang is a computational sociologist and Associate Professor of Sociology and the Institute for Advanced Computational Science at Stony Brook University, studying mobility, segregation, polarization, and AI in social science research."
+markdown_alt: /index.md
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I am a computational sociologist who applies natural language processing and computer vision to big data to study political, social, and organizational behavior. I received my Sociology PhD from the University of Arizona in 2020 and am an Associate Professor of [Sociology](https://www.stonybrook.edu/commcms/sociology//people/faculty/Zhang.php) and the [Institute for Advanced Computational Science (IACS)](https://iacs.stonybrook.edu/) at Stony Brook University, with affiliations in Asian and Asian American Studies, the AI Innovation Institute, and the Center for Changing Systems of Power, and as a research affiliate at New York University.
-
-My work has appeared in leading journals such as [Nature Communications](https://doi.org/10.1038/s41467-026-81098-z), the [American Journal of Sociology](https://yongjunzhang.com/files/Fiel-Zhang-2019_AJS.pdf), [Demography](https://doi.org/10.1215/00703370-12193739), the [Journal of Marriage and Family](https://yongjunzhang.com/files/jomf.12419.pdf), and [Poetics](https://doi.org/10.1016/j.poetic.2018.05.001), and has been recognized with the 2020 ASA James Coleman Award, among other honors. My current research examines mobility, segregation, and polarization in the U.S., and—increasingly—how AI shapes society and how society shapes AI, including the responsible use of AI to address challenges such as conflict, climate change, and community resilience.
-
-I teach Intro to Computational Social Science and Research Methods in Sociology at Stony Brook University. If you need CSS-related talks or workshops, feel free to reach out.
-
-[Download my CV here](https://yongjunzhang.com/files/zhang-vita.pdf).
+{% include bio.md %}
 
 ## Vibe Researching
 
@@ -45,9 +40,9 @@ I am developing *Vibe Researching* — a hands-on approach to doing empirical so
 <a class="osk-cta" href="https://github.com/joshzyj/open-scholar-skill">
 <span class="osk-mark"><svg viewBox="0 0 16 16" width="26" height="26" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path></svg></span>
 <span class="osk-body">
-<span class="osk-eyebrow">Open source · Claude Code plugin</span>
+<span class="osk-eyebrow">Source-available · Claude Code plugin</span>
 <span class="osk-title">open-scholar-skill</span>
-<span class="osk-desc">41 specialist AI skills that walk the full research pipeline — idea, literature, design, analysis, writing, verification, and submission. Free and open on GitHub.</span>
+<span class="osk-desc">35 specialist AI skills that walk the research pipeline — idea, literature, design, analysis, writing, verification, and submission. Free for academic and non-commercial research use.</span>
 </span>
 <span class="osk-go">View on GitHub&nbsp;→</span>
 </a>

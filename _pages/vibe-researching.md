@@ -2,6 +2,7 @@
 permalink: /vibe-researching/
 title: "Vibe Researching"
 excerpt: "A hands-on handbook for doing real social-science research with coding agents."
+markdown_alt: /vibe-researching.md
 author_profile: true
 ---
 

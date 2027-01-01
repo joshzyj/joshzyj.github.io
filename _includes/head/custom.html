@@ -23,4 +23,18 @@
 <meta name="msapplication-config" content="{{ base_path }}/images/browserconfig.xml?v=M44lzPylqQ">
 <meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
+<meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 300 | xml_escape }}">
+<!-- Agent-readable versions (Markdown) and site summary for AI agents -->
+{% if page.markdown_alt %}<link rel="alternate" type="text/markdown" href="{{ site.url }}{{ page.markdown_alt }}" title="Markdown version of this page">{% endif %}
+<link rel="alternate" type="text/plain" href="{{ site.url }}/llms.txt" title="llms.txt: site guide for AI agents">
+{% if page.paper %}
+<meta name="citation_title" content="{{ page.paper.title | xml_escape }}">
+<meta name="citation_author" content="Zhang, Yongjun">
+<meta name="citation_publication_date" content="{{ page.paper.date }}">
+{% if page.paper.journal %}<meta name="citation_journal_title" content="{{ page.paper.journal | xml_escape }}">{% endif %}
+<meta name="citation_publisher" content="{{ page.paper.publisher | xml_escape }}">
+<meta name="citation_doi" content="{{ page.paper.doi }}">
+{% if page.paper.pdf %}<meta name="citation_pdf_url" content="{{ site.url }}{{ page.paper.pdf }}">{% endif %}
+<meta name="citation_abstract_html_url" content="{{ site.url }}{{ page.url }}">
+{% endif %}
 <!-- end custom head snippets -->

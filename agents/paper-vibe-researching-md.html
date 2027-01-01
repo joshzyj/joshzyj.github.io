@@ -1,0 +1,14 @@
+---
+layout: null
+sitemap: false
+permalink: /papers/vibe-researching.md
+---
+{% assign pg = site.pages | where: "url", "/papers/vibe-researching/" | first %}{% assign pp = pg.paper %}# {{ pp.title }}
+
+Yongjun Zhang ({{ pp.date | slice: 0, 4 }}). {{ pp.journal | default: pp.publisher }}. DOI: https://doi.org/{{ pp.doi }}{% if pp.pdf %}. PDF: {{ site.url }}{{ pp.pdf }}{% endif %}{% if pp.preprint %}. Preprint: {{ pp.preprint }}{% endif %}
+
+## {{ pp.abstract_label | default: "Abstract" }}
+
+{{ pp.abstract }}
+
+HTML page: {{ site.url }}/papers/vibe-researching/

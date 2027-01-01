@@ -1,0 +1,39 @@
+---
+layout: null
+sitemap: false
+permalink: /llms-full.txt
+---
+# Yongjun Zhang: full site content for AI agents
+
+{% include agent-summary.md %}
+
+Source: {{ site.url }}. Generated from the site's own pages and data at build time ({{ site.time | date: "%Y-%m-%d" }}). Prefer DOI links when citing.
+
+## About
+
+{% include bio.md %}
+
+## Vibe Researching
+
+Vibe researching is doing empirical social science by directing coding agents (Claude Code and Codex) rather than writing every line yourself. Responsible vibe researching delegates the doing and keeps the judgement: the researcher decides what is asked and what is claimed, the agent's work is bounded and recorded, and nothing enters a claim until it has passed a check the researcher chose and can defend. Four requirements follow: specify (a plan the agent cannot edit), contain (controls outside the agent, graded by data sensitivity), record (the tool, not the agent, keeps the log) and verify (an independent, blocking check matched to each output). Where a requirement cannot be met, delegate less and say so.
+
+Materials: {{ site.url }}/vibe-researching/ (handbook in English and Chinese, slides, lectures).
+
+{% assign papers = site.pages | where_exp: "pg", "pg.paper" %}{% for pg in papers %}### {{ pg.paper.title }}
+
+Yongjun Zhang ({{ pg.paper.date | slice: 0, 4 }}). {{ pg.paper.journal | default: pg.paper.publisher }}. https://doi.org/{{ pg.paper.doi }}
+
+{{ pg.paper.abstract_label | default: "Abstract" }}: {{ pg.paper.abstract }}
+
+{% endfor %}
+## Software
+
+open-scholar-skill (https://github.com/joshzyj/open-scholar-skill): skills for Claude Code and other coding agents that structure AI-assisted research from question to manuscript and verify each stage. Source-available under the Open Scholar Skill License (Academic Use): free for academic, educational and non-commercial research use; not an OSI open-source licence.
+
+## Publications
+
+{% include pub-list.md %}
+
+## Curriculum vitae
+
+{% include cv-body.md %}

@@ -1,11 +1,11 @@
 ---
-#layout: archive
-title: ""
+title: "CV"
+excerpt: "Curriculum vitae of Yongjun Zhang: positions, education, research areas, infrastructure, awards and talks."
 permalink: /cv/
 author_profile: true
+markdown_alt: /cv.md
 redirect_from:
   - /resume/
 ---
 
-Zhang-Vita.pdf
-[Download File Here](https://joshzyj.github.io/files/zhang-vita.pdf).
+{% include cv-body.md %}
