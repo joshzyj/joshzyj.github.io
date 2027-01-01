@@ -2,6 +2,8 @@
 
 My work has appeared in leading journals such as [Nature Communications](https://doi.org/10.1038/s41467-026-81098-z), the [American Journal of Sociology](https://yongjunzhang.com/files/Fiel-Zhang-2019_AJS.pdf), [Demography](https://doi.org/10.1215/00703370-12193739), the [Journal of Marriage and Family](https://yongjunzhang.com/files/jomf.12419.pdf), and [Poetics](https://doi.org/10.1016/j.poetic.2018.05.001), and has been recognized with the 2020 ASA James Coleman Award, among other honors. My current research examines mobility, segregation, and polarization in the U.S., and—increasingly—how AI shapes society and how society shapes AI, including the responsible use of AI to address challenges such as conflict, climate change, and community resilience.
 
+Our [research on partisan segregation in everyday mobility](https://doi.org/10.1038/s41598-023-36946-z) (*Scientific Reports*, 2023) has been covered by *The New York Times* and cited in *TIME* and in an [NPR story on political sorting](https://www.npr.org/2026/06/08/nx-s1-5831305/the-red-state-blue-state-divide-is-real-but-its-driven-by-more-than-just-politics) carried by public radio stations across the country.
+
 I teach Intro to Computational Social Science and Research Methods in Sociology at Stony Brook University. If you need CSS-related talks or workshops, feel free to reach out.
 
 [Download my CV here](https://yongjunzhang.com/files/zhang-vita.pdf).
