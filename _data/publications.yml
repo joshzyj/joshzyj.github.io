@@ -272,6 +272,11 @@ other:
     venue: "Visualization in Data Science (VDS at IEEE VIS)"
     doi: "10.48550/arXiv.2309.11454"
     key: yu2023
+  - year: 2023
+    authors: "Yongjun Zhang"
+    title: "Review of Rough Draft of History: A Century of US Social Movements in the News"
+    venue: "Contemporary Sociology"
+    key: zhang2023review
   - year: 2022
     authors: "Hao Lin, Pradeep Nalluri, Lantian Li, Yifan Sun, and Yongjun Zhang"
     title: "Multiplex Anti-Asian Sentiment before and during the Pandemic: Introducing New Datasets from Twitter Mining"

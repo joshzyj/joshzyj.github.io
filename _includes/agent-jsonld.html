@@ -78,8 +78,8 @@
   "author": {"@id": "{{ site.url }}/#person", "name": "Yongjun Zhang"},
   "datePublished": {{ page.paper.date | jsonify }},
   "publisher": {{ page.paper.publisher | jsonify }},
-  "abstract": {{ page.paper.abstract | jsonify }},
-  "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": {{ page.paper.doi | jsonify }}},
+{% unless page.paper.abstract_label %}  "abstract": {{ page.paper.abstract | jsonify }},
+{% endunless %}  "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": {{ page.paper.doi | jsonify }}},
   "url": "https://doi.org/{{ page.paper.doi }}"{% if page.paper.pdf %},
   "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "{{ site.url }}{{ page.paper.pdf }}"}{% endif %}
 }

@@ -23,6 +23,7 @@
 <meta name="msapplication-config" content="{{ base_path }}/images/browserconfig.xml?v=M44lzPylqQ">
 <meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
+<meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 300 | xml_escape }}">
 <!-- Agent-readable versions (Markdown) and site summary for AI agents -->
 {% if page.markdown_alt %}<link rel="alternate" type="text/markdown" href="{{ site.url }}{{ page.markdown_alt }}" title="Markdown version of this page">{% endif %}
 <link rel="alternate" type="text/plain" href="{{ site.url }}/llms.txt" title="llms.txt: site guide for AI agents">
