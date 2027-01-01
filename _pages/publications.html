@@ -1,0 +1,126 @@
+---
+permalink: /publications/
+title: "Publications"
+excerpt: "Peer-reviewed articles, edited volumes, preprints and proceedings by Yongjun Zhang, with DOIs."
+markdown_alt: /publications.md
+author_profile: true
+areas:
+  - "Segregation & mobility"
+  - "AI & computational methods"
+  - "Politics & movements"
+  - "Race & ethnicity"
+  - "Family, gender & health"
+---
+{%- assign pubs = site.data.publications -%}
+<style>
+.pubs { --acc:#a84a22; --acc-soft:#f7ece2; --ink:#2b2b2b; --muted:#6a6058; --line:#e6e1dc; }
+.pubs-intro { font-size:.95em; color:var(--muted); line-height:1.6; margin-bottom:1.2em; }
+.pubs-stats { display:flex; flex-wrap:wrap; gap:.6em; margin:0 0 1.4em; padding:0; list-style:none; }
+.pubs-stats li { background:var(--acc-soft); border-radius:8px; padding:.45em .8em; font-size:.82em; color:var(--ink); }
+.pubs-stats b { color:var(--acc); font-size:1.15em; margin-right:.2em; }
+.pubs h2 { font-size:1.15em; letter-spacing:.02em; border-bottom:1px solid var(--line); padding-bottom:.3em; margin:2em 0 .8em; }
+.pubs-feature { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:.9em; margin:0 0 .5em; }
+.pubs-card { display:block; border:1px solid var(--line); border-top:3px solid var(--acc); border-radius:8px; padding:.9em 1em; text-decoration:none !important; color:inherit !important; background:#fcfbfa; transition:box-shadow .15s, transform .15s; }
+.pubs-card:hover { box-shadow:0 4px 14px rgba(0,0,0,.08); transform:translateY(-2px); }
+.pubs-card .c-venue { font-size:.7em; letter-spacing:.08em; text-transform:uppercase; color:var(--acc); font-weight:700; }
+.pubs-card .c-title { font-size:.92em; font-weight:600; line-height:1.35; margin:.3em 0 0; color:var(--ink); }
+.pubs-card .c-year { font-size:.75em; color:var(--muted); margin-top:.4em; }
+.pubs-filter { display:flex; flex-wrap:wrap; gap:.45em; margin:.2em 0 1em; }
+.pubs-filter button { font:inherit; font-size:.78em; border:1px solid var(--line); background:#fff; color:var(--ink); border-radius:999px; padding:.35em .9em; cursor:pointer; }
+.pubs-filter button[aria-pressed="true"] { background:var(--acc); border-color:var(--acc); color:#fff; }
+.pubs-year { display:grid; grid-template-columns:4.2em 1fr; gap:0 1em; margin:0 0 .4em; }
+.pubs-year > h3 { margin:.15em 0 0; font-size:1em; color:var(--acc); font-weight:700; }
+.pubs-year > ul, .pubs-plain { list-style:none; margin:0; padding:0; }
+.pub { padding:.15em 0 .9em; margin:0 0 .9em; border-bottom:1px dashed var(--line); }
+.pub p { margin:0 0 .2em; }
+.pub-title { font-weight:600; font-size:.95em; line-height:1.35; }
+.pub-title a { color:var(--ink) !important; text-decoration:none; }
+.pub-title a:hover { color:var(--acc) !important; text-decoration:underline; }
+.pub-authors { font-size:.82em; color:var(--muted); }
+.pub-authors strong { color:var(--ink); }
+.pub-venue { font-size:.85em; }
+.pub-badge { display:inline-block; font-size:.72em; background:var(--acc-soft); color:var(--acc); border-radius:4px; padding:.05em .45em; margin-left:.3em; vertical-align:1px; }
+.pub-links { margin-top:.35em !important; }
+.pub-btn { display:inline-block; font-size:.7em; font-weight:600; letter-spacing:.04em; border:1px solid var(--line); border-radius:4px; padding:.1em .55em; margin:0 .35em .2em 0; color:var(--muted) !important; text-decoration:none !important; }
+.pub-btn:hover { border-color:var(--acc); color:var(--acc) !important; }
+.pub-cite { display:inline; }
+.pub-cite summary { list-style:none; cursor:pointer; }
+.pub-cite summary::-webkit-details-marker { display:none; }
+.pub-cite[open] summary { border-color:var(--acc); color:var(--acc) !important; }
+.pub-cite pre { font-size:.68em; background:#f6f4f2; border:1px solid var(--line); border-radius:6px; padding:.6em .8em; margin:.4em 0 0; white-space:pre-wrap; }
+.pub-links { display:inline; }
+.pub.is-hidden, .pubs-year.is-empty { display:none; }
+@media (max-width:600px){ .pubs-year { grid-template-columns:1fr; } .pubs-year > h3 { margin-bottom:.3em; } }
+</style>
+
+<div class="pubs">
+<p class="pubs-intro">Newest first, with DOIs. Also on <a href="https://scholar.google.com/citations?user=3t2vqB0AAAAJ">Google Scholar</a> and in the <a href="/files/zhang-vita.pdf">CV (PDF)</a>. Download everything as <a href="/publications.bib">BibTeX</a>; AI agents can read the <a href="/publications.md">Markdown version</a>.</p>
+<ul class="pubs-stats">
+  <li><b>{{ pubs.articles | size }}</b> journal articles</li>
+  <li><b>{{ pubs.books | size }}</b> edited volumes &amp; special issues</li>
+  <li><b>{{ pubs.other | size }}</b> preprints, proceedings &amp; reviews</li>
+</ul>
+
+<h2>Highlights</h2>
+<div class="pubs-feature">
+{%- assign everything = pubs.articles | concat: pubs.other -%}
+{%- for p in everything -%}{%- if p.featured -%}
+  <a class="pubs-card" href="{% if p.doi %}https://doi.org/{{ p.doi }}{% else %}{{ p.url }}{% endif %}">
+    <div class="c-venue">{{ p.venue }}</div>
+    <p class="c-title">{{ p.title }}</p>
+    <div class="c-year">{{ p.year }}{% if p.authors != "Yongjun Zhang" %} · with co-authors{% endif %}</div>
+  </a>
+{%- endif -%}{%- endfor %}
+</div>
+
+<h2>Journal articles</h2>
+<div class="pubs-filter" role="group" aria-label="Filter by research area">
+  <button type="button" data-area="all" aria-pressed="true">All</button>
+  {%- for a in page.areas %}
+  <button type="button" data-area="{{ a | downcase | replace: ' & ', '-' | replace: ', ', '-' | replace: ' ', '-' }}" aria-pressed="false">{{ a }}</button>
+  {%- endfor %}
+</div>
+{%- assign by_year = pubs.articles | group_by: "year" -%}
+{%- for g in by_year %}
+<div class="pubs-year">
+  <h3>{{ g.name }}</h3>
+  <ul>
+  {%- for p in g.items %}
+  {% include pub-item.html p=p %}
+  {%- endfor %}
+  </ul>
+</div>
+{%- endfor %}
+
+<h2>Edited volumes &amp; special issues</h2>
+<ul class="pubs-plain">
+{%- for p in pubs.books %}
+{% include pub-item.html p=p %}
+{%- endfor %}
+</ul>
+
+<h2>Preprints, proceedings &amp; reviews</h2>
+<ul class="pubs-plain">
+{%- for p in pubs.other %}
+{% include pub-item.html p=p %}
+{%- endfor %}
+</ul>
+</div>
+
+<script>
+(function(){
+  var btns=document.querySelectorAll('.pubs-filter button');
+  btns.forEach(function(b){ b.addEventListener('click',function(){
+    var area=b.getAttribute('data-area');
+    btns.forEach(function(x){ x.setAttribute('aria-pressed', x===b ? 'true':'false'); });
+    document.querySelectorAll('.pubs-year').forEach(function(y){
+      var shown=0;
+      y.querySelectorAll('.pub').forEach(function(li){
+        var hit = area==='all' || (' '+li.getAttribute('data-areas')+' ').indexOf(' '+area+' ')>-1;
+        li.classList.toggle('is-hidden', !hit); if(hit) shown++;
+      });
+      y.classList.toggle('is-empty', shown===0);
+    });
+  }); });
+})();
+</script>

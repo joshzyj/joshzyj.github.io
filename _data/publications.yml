@@ -2,7 +2,8 @@
 # /publications.bib. Transcribed from files/zhang-vita.pdf (last updated 2026-12-24).
 # When a paper is added, add it here once; every page above updates on the next build.
 # Fields: year, authors, title, venue, details (optional), url (DOI link preferred),
-# doi (optional), key (BibTeX key), note (optional), topics (optional).
+# doi (optional), key (BibTeX key), note (optional), areas (filter chips on
+# /publications/), pdf (local copy in /files/), featured (shown as a highlight card).
 
 articles:
   - year: 2026
@@ -11,7 +12,8 @@ articles:
     venue: "Nature Communications"
     doi: "10.1038/s41467-026-81098-z"
     key: tong2026
-    topics: [health, demography]
+    areas: ["Family, gender & health"]
+    featured: true
   - year: 2026
     authors: "Yi Wang and Yongjun Zhang"
     title: "Languaging anti–East Asian Racism: Examining Raciolinguistic, Embodied, and Status-Based Slurs on Twitter over Fourteen Years"
@@ -19,147 +21,152 @@ articles:
     details: "Forthcoming"
     doi: "10.1016/j.langcom.2026.07.002"
     key: wang2026
-    topics: [race, anti-Asian discourse, text]
+    areas: ["Race & ethnicity", "AI & computational methods"]
   - year: 2026
     authors: "Yongjun Zhang"
     title: "Vibe Researching: Can AI Agents with Skills Replace or Augment Social Scientists?"
     venue: "Chinese Sociological Review"
     doi: "10.1080/21620555.2026.2707167"
     key: zhang2026vibe
-    topics: [AI agents, research integrity]
+    areas: ["AI & computational methods"]
+    featured: true
   - year: 2026
     authors: "Ting-Syuan Lin and Yongjun Zhang"
     title: "Multidimensional Segregation Among Asian American Voters: Racial, Income, and Partisan Sorting in New York and California"
     venue: "Population, Space and Place"
     doi: "10.1002/psp.70271"
     key: lin2026
-    topics: [segregation, Asian American politics]
+    areas: ["Segregation & mobility", "Politics & movements", "Race & ethnicity"]
   - year: 2025
     authors: "Hao Lin and Yongjun Zhang"
     title: "Navigating the Risks of Using Large Language Models for Text Annotation in Social Science Research"
     venue: "Social Science Computer Review"
     doi: "10.1177/08944393251366243"
     key: lin2025
-    topics: [LLMs, measurement]
+    areas: ["AI & computational methods"]
   - year: 2025
     authors: "Yongjun Zhang"
     title: "Generative AI has lowered the barriers to computational social sciences"
     venue: "Journal of Intelligent Society"
     doi: "10.48550/arXiv.2311.10833"
     key: zhang2025genai
-    topics: [generative AI, computational social science]
+    areas: ["AI & computational methods"]
+    pdf: /files/Generative_AI_and_CSS.pdf
   - year: 2025
     authors: "Yongjun Zhang and Siwei Cheng"
     title: "Mobility-based Segregation in U.S. Metropolitan Areas"
     venue: "Demography"
     doi: "10.1215/00703370-12193739"
     key: zhang2025mobility
-    topics: [segregation, human mobility]
+    areas: ["Segregation & mobility"]
+    featured: true
   - year: 2025
     authors: "Siwei Cheng, Yongjun Zhang, and Jenna Shaw"
     title: "Economic Inequality and the Geography of Activity Space Segregation: Combining Mobile Device Data and Census Data"
     venue: "RSF: The Russell Sage Foundation Journal of the Social Sciences"
     doi: "10.7758/RSF.2025.11.1.07"
     key: cheng2025
-    topics: [segregation, inequality, human mobility]
+    areas: ["Segregation & mobility"]
   - year: 2024
     authors: "Thomas V. Maher, Charles Seguin, and Yongjun Zhang"
     title: "The Racial Limits of Disruption: How Race and Tactics Influence Social Movement Organization Testimony Before Congress, 1960-1995"
     venue: "Social Forces"
     doi: "10.1093/sf/soae073"
     key: maher2024
-    topics: [social movements, race]
+    areas: ["Politics & movements", "Race & ethnicity"]
   - year: 2024
     authors: "Yongjun Zhang and Jennifer Heerwig"
     title: "Gender, Race, and Intersectionality in the Political Donations of America’s Corporate Elite"
     venue: "The Sociological Quarterly"
     doi: "10.1080/00380253.2024.2314069"
     key: zhang2024
-    topics: [political sociology, elites]
+    areas: ["Politics & movements", "Race & ethnicity", "Family, gender & health"]
   - year: 2023
     authors: "Andrew Davis and Yongjun Zhang"
     title: "Civil Society and Democracy under Pressure: Does Authoritarian Mobilization and Party Incapacity Diminish the Positive Effect of Civil Society?"
     venue: "The Sociological Quarterly"
     doi: "10.1080/00380253.2023.2289500"
     key: davis2023
-    topics: [civil society, democracy]
+    areas: ["Politics & movements"]
   - year: 2023
     authors: "Yongjun Zhang"
     title: "Spatial Segregation and Voting Behavior among Asian Americans in 2020 General Election"
     venue: "Social Science Research"
     doi: "10.1016/j.ssresearch.2023.102929"
     key: zhang2023voting
-    topics: [segregation, Asian American politics]
+    areas: ["Segregation & mobility", "Politics & movements", "Race & ethnicity"]
   - year: 2023
     authors: "Yongjun Zhang, Hao Lin, Yi Wang, and Xinguang Fan"
     title: "Sinophobia was popular in Chinese language communities on Twitter during the early COVID-19 pandemic"
     venue: "Humanities and Social Sciences Communications"
     url: "https://www.nature.com/articles/S41599-023-01959-6"
     key: zhang2023sinophobia
-    topics: [anti-Asian discourse, text]
+    areas: ["Race & ethnicity", "AI & computational methods"]
+    pdf: /files/sinophobia.pdf
   - year: 2023
     authors: "Yongjun Zhang, Siwei Cheng, Zhi Li, and Wenhao Jiang"
     title: "Human mobility patterns are associated with experienced partisan segregation in US Metropolitan areas"
     venue: "Scientific Reports"
     url: "https://www.nature.com/articles/s41598-023-36946-z"
     key: zhang2023partisan
-    topics: [segregation, polarization, human mobility]
+    areas: ["Segregation & mobility", "Politics & movements"]
   - year: 2023
     authors: "Jamie Sommer, Yongjun Zhang, and John Shandra"
     title: "Ecologically unequal exchange, repression, and forest loss: How China’s demand for agricultural products impacts the natural environment"
     venue: "Environmental Development"
     doi: "10.1016/j.envdev.2023.100866"
     key: sommer2023
-    topics: [environment]
+    areas: ["Politics & movements"]
   - year: 2023
     authors: "Charles Seguin, Thomas Maher, and Yongjun Zhang"
     title: "A Seat at the Table: A New Dataset of Social Movement Organization Representation Before Congress during the 20th Century"
     venue: "Socius"
     doi: "10.1177/23780231221144598"
     key: seguin2023
-    topics: [social movements, data]
+    areas: ["Politics & movements"]
   - year: 2022
     authors: "Yongjun Zhang and Jennifer Heerwig"
     title: "Gender, Race, and Intersectionality in Campaign Cash to the U.S. Congress, 1990-2014"
     venue: "Socius"
     doi: "10.1177/23780231221121063"
     key: zhang2022campaign
-    topics: [political sociology]
+    areas: ["Politics & movements", "Race & ethnicity", "Family, gender & health"]
   - year: 2022
     authors: "Xinguang Fan and Yongjun Zhang"
     title: "‘Just a Virus’ or Politicized Virus? Global Media Reporting of China on COVID-19"
     venue: "Chinese Sociological Review"
     doi: "10.1080/21620555.2022.2116308"
     key: fan2022
-    topics: [media, text]
+    areas: ["Politics & movements", "AI & computational methods"]
   - year: 2022
     authors: "Yongjun Zhang, Sienna Thorgusen, and Xinguang Fan"
     title: "News Coverage of Social Protests in Global Society"
     venue: "International Journal of Comparative Sociology"
     doi: "10.1177/00207152221085601"
     key: zhang2022protest
-    topics: [social movements, media]
+    areas: ["Politics & movements"]
   - year: 2021
     authors: "Yongjun Zhang"
     title: "Corporate Responses to COVID-19: A Nonmarket Strategy Approach"
     venue: "Sociological Perspectives"
     doi: "10.1177/07311214211017587"
     key: zhang2021
-    topics: [organizations]
+    areas: ["Politics & movements"]
   - year: 2021
     authors: "Charles Seguin, Chris Julien, and Yongjun Zhang"
     title: "The Stability of Androgynous Names: Dynamics of Gendered Naming Practices in the United States 1880-2016"
     venue: "Poetics"
     doi: "10.1016/j.poetic.2020.101501"
     key: seguin2021
-    topics: [culture, gender]
+    areas: ["Family, gender & health"]
   - year: 2020
     authors: "Thomas Maher, Charles Seguin, Yongjun Zhang, and Andrew Davis"
     title: "Social Scientists’ Testimony before Congress in the United States between 1946-2016, Trends from a New Dataset"
     venue: "PLOS One"
     doi: "10.1371/journal.pone.0230104"
     key: maher2020
-    topics: [science and policy, data]
+    areas: ["Politics & movements"]
+    pdf: /files/pone.pdf
   - year: 2019
     authors: "Andrew Davis and Yongjun Zhang"
     title: "Civil Society and Exposure to Domestic Terrorist Attacks: Evidence from a Cross-National Quantitative Analysis, 1970-2010"
@@ -167,7 +174,7 @@ articles:
     note: "Equal authorship"
     doi: "10.1177/0020715219837752"
     key: davis2019
-    topics: [civil society, terrorism]
+    areas: ["Politics & movements"]
   - year: 2019
     authors: "Jeremy Fiel and Yongjun Zhang"
     title: "With All Deliberate Speed: The Reversal of Court-Ordered School Desegregation, 1970-2013"
@@ -176,7 +183,9 @@ articles:
     note: "Equal authorship"
     doi: "10.1086/703044"
     key: fiel2019
-    topics: [segregation, education]
+    areas: ["Segregation & mobility"]
+    pdf: /files/Fiel-Zhang-2019_AJS.pdf
+    featured: true
   - year: 2018
     authors: "Alexander Kinney, Andrew Davis, and Yongjun Zhang"
     title: "Theming for Terror: Organizational Adornment in Terrorist Propaganda"
@@ -185,7 +194,7 @@ articles:
     note: "2018 Raymond V. Bowers Award for Outstanding Graduate Student Paper"
     doi: "10.1016/j.poetic.2018.05.001"
     key: kinney2018
-    topics: [organizations, culture]
+    areas: ["Politics & movements"]
   - year: 2017
     authors: "Jeremy Fiel and Yongjun Zhang"
     title: "Three Dimensions of Change in School Segregation: A Grade-Period-Cohort Analysis"
@@ -193,7 +202,7 @@ articles:
     details: "55 (1): 33–58"
     doi: "10.1007/s13524-017-0632-9"
     key: fiel2017
-    topics: [segregation, education]
+    areas: ["Segregation & mobility"]
   - year: 2017
     authors: "Yongjun Zhang"
     title: "Premarital Cohabitation and Marital Dissolution in Postreform China"
@@ -201,7 +210,8 @@ articles:
     details: "79 (5): 1435–1449"
     doi: "10.1111/jomf.12419"
     key: zhang2017
-    topics: [family, China]
+    areas: ["Family, gender & health"]
+    pdf: /files/jomf.12419.pdf
 
 books:
   - year: 2024
@@ -210,6 +220,7 @@ books:
     venue: "Routledge"
     details: "Edited volume"
     key: wu2024
+    areas: ["AI & computational methods"]
   - year: 2023
     authors: "Yongjun Zhang and Tianji Cai"
     title: "Computational Social Science in Chinese Societies"
@@ -217,6 +228,7 @@ books:
     details: "Special issue, 55 (1)"
     url: "https://www.tandfonline.com/toc/mcsa20/55/1"
     key: zhang2023special
+    areas: ["AI & computational methods"]
   - year: 2023
     authors: "Sampson Blair and Yongjun Zhang"
     title: "Cohabitation and the Evolving Nature of Intimate and Family Relationships"
@@ -224,6 +236,7 @@ books:
     details: "Edited volume"
     doi: "10.1108/S1530-353520230000024012"
     key: blair2023
+    areas: ["Family, gender & health"]
 
 other:
   - year: 2026
@@ -233,7 +246,8 @@ other:
     doi: "10.31235/osf.io/duw9h"
     page: /papers/responsible-vibe-researching/
     key: zhang2026responsible
-    topics: [AI agents, research integrity]
+    areas: ["AI & computational methods"]
+    pdf: /files/responsible-vibe-researching.pdf
   - year: 2026
     authors: "Yuting He, Tianhao Li, Jiebiao Wang, and Yongjun Zhang"
     title: "Detecting Divisive Language: A Concept-Grounded, LLM-Guided Pipeline for Polarizing Social Media Sphere"
@@ -241,6 +255,7 @@ other:
     details: "20 (1): 2980–2986"
     doi: "10.1609/icwsm.v20i1.42796"
     key: he2026
+    areas: ["AI & computational methods", "Politics & movements"]
   - year: 2026
     authors: "Yongjun Zhang"
     title: "Review of The Candidates: Amateurs and Professionals in French Politics"
@@ -248,44 +263,55 @@ other:
     details: "132 (1): 205–207"
     doi: "10.1086/741519"
     key: zhang2026review
+    areas: ["Politics & movements"]
   - year: 2025
     authors: "Yue Yu, Yifang Wang, Yongjun Zhang, Huamin Qu, and Dongyu Liu"
     title: "InclusiViz: Visual Analytics of Human Mobility Data for Understanding and Mitigating Urban Segregation"
     venue: "IEEE Pacific Visualization 2025"
     url: "https://arxiv.org/abs/2501.03594"
     key: yu2025
+    areas: ["Segregation & mobility", "AI & computational methods"]
   - year: 2023
     authors: "Yongjun Zhang"
     title: "LLVMs4Protest: Harnessing the Power of Large Language and Vision Models for Deciphering Protests in the News"
     venue: "arXiv preprint"
     doi: "10.48550/arXiv.2311.18241"
     key: zhang2023llvm
+    areas: ["AI & computational methods", "Politics & movements"]
+    pdf: /files/LLVM4Protest.pdf
   - year: 2023
     authors: "Yongjun Zhang, Sijia Liu, Yi Wang, and Xinguang Fan"
     title: "Detecting Fake News on Twitter in the Chinese Language Community"
     venue: "arXiv preprint"
     doi: "10.48550/arXiv.2304.03454"
     key: zhang2023fakenews
+    areas: ["AI & computational methods", "Race & ethnicity"]
+    pdf: /files/Fake_News.pdf
   - year: 2023
     authors: "Yue Yu, Yifang Wang, Qisen Yang, Di Weng, Yongjun Zhang, Xiaogang Wu, Yingcai Wu, and Huamin Qu"
     title: "NeighViz: Towards Better Understanding of Neighborhood Effects on Social Groups with Spatial Data"
     venue: "Visualization in Data Science (VDS at IEEE VIS)"
     doi: "10.48550/arXiv.2309.11454"
     key: yu2023
+    areas: ["Segregation & mobility", "AI & computational methods"]
   - year: 2023
     authors: "Yongjun Zhang"
     title: "Review of Rough Draft of History: A Century of US Social Movements in the News"
     venue: "Contemporary Sociology"
     key: zhang2023review
+    areas: ["Politics & movements"]
   - year: 2022
     authors: "Hao Lin, Pradeep Nalluri, Lantian Li, Yifan Sun, and Yongjun Zhang"
     title: "Multiplex Anti-Asian Sentiment before and during the Pandemic: Introducing New Datasets from Twitter Mining"
     venue: "12th Workshop on Computational Approaches to Subjectivity, Sentiment & Social Media Analysis (WASSA)"
     url: "https://osf.io/xtw4c/"
     key: lin2022
+    areas: ["Race & ethnicity", "AI & computational methods"]
+    pdf: /files/covid19_and_anti_asian_hate_speech.pdf
   - year: 2021
     authors: "Yongjun Zhang"
     title: "The Power of Shareholder Political Transparency Activism"
     venue: "Academy of Management Proceedings"
     doi: "10.5465/AMBPP.2021.173"
     key: zhang2021aom
+    areas: ["Politics & movements"]
