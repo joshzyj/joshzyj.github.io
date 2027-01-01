@@ -1,0 +1,91 @@
+---
+title: "CV"
+excerpt: "Curriculum vitae of Yongjun Zhang: positions, education, research areas, infrastructure, awards and talks."
+permalink: /cv/
+author_profile: true
+markdown_alt: /cv.md
+redirect_from:
+  - /resume/
+---
+{%- assign cv = site.data.cv -%}
+<style>
+.cv { --acc:#a84a22; --acc-soft:#f7ece2; --ink:#2b2b2b; --muted:#6a6058; --line:#e6e1dc; }
+.cv-top { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.8em; background:var(--acc-soft); border-radius:10px; padding:.9em 1.1em; margin-bottom:1.6em; }
+.cv-top p { margin:0; font-size:.85em; color:var(--muted); line-height:1.5; }
+.cv-top strong { color:var(--ink); }
+.cv-dl { display:inline-block; background:var(--acc); color:#fff !important; text-decoration:none !important; font-size:.8em; font-weight:600; border-radius:6px; padding:.5em 1em; white-space:nowrap; }
+.cv-dl:hover { background:#8a3a18; }
+.cv h2 { font-size:1.1em; letter-spacing:.02em; border-bottom:1px solid var(--line); padding-bottom:.3em; margin:1.8em 0 .8em; }
+.cv-rows { list-style:none; margin:0; padding:0; }
+.cv-rows li { display:grid; grid-template-columns:6.5em 1fr; gap:0 1em; padding:.45em 0; border-bottom:1px dashed var(--line); font-size:.9em; line-height:1.45; }
+.cv-rows li:last-child { border-bottom:0; }
+.cv-when { color:var(--acc); font-weight:700; font-variant-numeric:tabular-nums; }
+.cv-what { font-weight:600; color:var(--ink); }
+.cv-where { color:var(--muted); }
+.cv-note { display:block; font-size:.88em; color:var(--muted); }
+.cv-text { font-size:.9em; line-height:1.6; }
+.cv-infra { list-style:none; margin:0; padding:0; }
+.cv-infra li { border-left:3px solid var(--acc); background:#fcfbfa; border-radius:0 8px 8px 0; padding:.7em 1em; margin:0 0 .7em; font-size:.88em; line-height:1.5; }
+.cv-infra b { color:var(--ink); }
+.cv-infra a { font-weight:600; }
+.cv-plain { list-style:none; margin:0; padding:0; }
+.cv-plain li { padding:.45em 0; border-bottom:1px dashed var(--line); font-size:.9em; line-height:1.45; }
+.cv-plain li:last-child { border-bottom:0; }
+.cv-more { font-size:.9em; }
+@media (max-width:600px){ .cv-rows li { grid-template-columns:1fr; } .cv-when { font-size:.9em; } }
+</style>
+
+<div class="cv">
+<div class="cv-top">
+  <p><strong>Yongjun Zhang</strong><br>{{ cv.address }}<br>Last updated {{ cv.updated }}</p>
+  <a class="cv-dl" href="/files/zhang-vita.pdf">Download full CV (PDF)</a>
+</div>
+
+<h2>Positions</h2>
+<ul class="cv-rows">
+{%- for x in cv.positions %}
+  <li><span class="cv-when">{{ x.when }}</span><span><span class="cv-what">{{ x.what }}</span><br><span class="cv-where">{{ x.where }}</span></span></li>
+{%- endfor %}
+</ul>
+
+<h2>Education</h2>
+<ul class="cv-rows">
+{%- for x in cv.education %}
+  <li><span class="cv-when">{{ x.when }}</span><span><span class="cv-what">{{ x.what }}</span>, <span class="cv-where">{{ x.where }}</span>{% if x.note %}<span class="cv-note">{{ x.note }}</span>{% endif %}</span></li>
+{%- endfor %}
+</ul>
+
+<h2>Research areas</h2>
+<p class="cv-text">{{ cv.areas }}</p>
+
+<h2>Publications</h2>
+<p class="cv-more">All articles, edited volumes and preprints with DOIs are on the <a href="/publications/">Publications page</a>.</p>
+
+<h2>Research infrastructure &amp; public datasets</h2>
+<ul class="cv-infra">
+{%- for x in cv.infrastructure %}
+  <li><b>{{ x.name }}</b>{% if x.when %} ({{ x.when }}){% endif %}. {{ x.text }}{% if x.url %} <a href="{{ x.url }}">GitHub →</a>{% endif %}</li>
+{%- endfor %}
+</ul>
+
+<h2>Selected awards</h2>
+<ul class="cv-rows">
+{%- for x in cv.awards %}
+  <li><span class="cv-when">{{ x.when }}</span><span><span class="cv-what">{{ x.what }}</span><br><span class="cv-where">{{ x.where }}</span></span></li>
+{%- endfor %}
+</ul>
+
+<h2>Selected invited talks, {{ cv.talks_year }}</h2>
+<ul class="cv-plain">
+{%- for x in cv.talks %}
+  <li><span class="cv-what">“{{ x.what }}”</span><br><span class="cv-where">{{ x.where }}</span></li>
+{%- endfor %}
+</ul>
+
+<h2>Teaching</h2>
+<ul class="cv-plain">
+{%- for x in cv.teaching %}
+  <li><span class="cv-what">{{ x.what }}</span> · <span class="cv-where">{{ x.where }}</span></li>
+{%- endfor %}
+</ul>
+</div>
